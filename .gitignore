@@ -1,0 +1,8 @@
+build/
+DerivedData/
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# Local development brief
+/docs/SPEC.md
